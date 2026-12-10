@@ -57,6 +57,14 @@ SharedPreferences as the data source.
 
 ### Running the samples
 
+To fetch dependencies for all samples and supporting packages at once:
+
+```
+./scripts/pub_get.sh
+```
+
+To run an individual sample:
+
 ```
 cd <sample_directory>
 flutter run 
